@@ -62,9 +62,9 @@ To target real APIs, replace the arrays with endpoint objects like:
 ```json
 [
   {
-    "name": "my-rest-api",
+    "name": "owasp-juice-shop-rest",
     "kind": "rest",
-    "url": "https://example.com/login"
+    "url": "https://demo.owasp-juice.shop/rest/user/login"
   }
 ]
 ```
@@ -72,9 +72,9 @@ To target real APIs, replace the arrays with endpoint objects like:
 ```json
 [
   {
-    "name": "my-graphql-api",
+    "name": "trevorblades-graphql",
     "kind": "graphql",
-    "url": "https://example.com/graphql"
+    "url": "https://countries.trevorblades.com/"
   }
 ]
 ```
